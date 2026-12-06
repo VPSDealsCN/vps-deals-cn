@@ -23,8 +23,8 @@
 | 5 | ByteVirt | VPS-1024-KVM-US | 美国 | 普通国际线 | 年付 $20 （折合月均约 $1.67） | 缺货 |
 | 6 | VMISS | Basic · HK INTL | 中国香港 | 普通国际线 | 年付 30 加元 （折合月均约 $1.82） | 有货 |
 | 7 | ByteVirt | VPS-1024-KVM-HK | 中国香港 | 普通国际线 | 年付 $22 （折合月均约 $1.83） | 缺货 |
-| 8 | ByteVirt | VPS-1024-KVM-JP | 日本 · 东京 | 普通国际线 | 年付 $22 （折合月均约 $1.83） | 缺货 |
-| 9 | ByteVirt | VPS-1024-KVM-SG | 新加坡 | 普通国际线 | 年付 $22 （折合月均约 $1.83） | 缺货 |
+| 8 | ByteVirt | VPS-1024-KVM-JP | 日本 · 东京 | 普通国际线 | 年付 $22 （折合月均约 $1.83） | 有货 |
+| 9 | ByteVirt | VPS-1024-KVM-SG | 新加坡 | 普通国际线 | 年付 $22 （折合月均约 $1.83） | 有货 |
 | 10 | RackNerd | [1 GB KVM VPS](https://cuddy.beer/plan/racknerd-1-gb-kvm-vps/) | — | 普通国际线 | 年付 $21.99 （折合月均约 $1.83） | 有货 |
 
 缺货款点 [Telegram 频道](https://t.me/VPSDealsCN) 蹲补货，补货会第一时间推送。
@@ -35,16 +35,16 @@
 
 | # | 商家 | 套餐 | 机房 | 线路 | 推荐分 | 价格 | 库存 |
 |---|------|------|------|------|--------|------|------|
-| 1 | 搬瓦工 | [MegaBox-Pro · 限量版](https://cuddy.beer/plan/bandwagonhost-megabox-pro/) | 美国 · 洛杉矶（DC1） | CN2 GIA / CMIN2 | 70 | $49/年（折合月均约 $4.08） | 缺货 |
-| 2 | 搬瓦工 | [BIGGERBOX-PRO · 限量版](https://cuddy.beer/plan/bandwagonhost-biggerbox-pro/) | 美国 · 洛杉矶（DC1） | CN2 GIA / CMIN2 | 68 | $39/年（折合月均约 $3.25） | 缺货 |
-| 3 | 搬瓦工 | [MINIBOX-10-512 · 限量版](https://cuddy.beer/plan/bandwagonhost-minibox-10-512/) | 美国 · 洛杉矶（DC99） | CN2 GIA | 64 | $29/年（折合月均约 $2.42） | 有货 |
-| 4 | 搬瓦工 | [BIGGERBOX-20-1024 · 限量版](https://cuddy.beer/plan/bandwagonhost-biggerbox-20-1024/) | 美国 · 洛杉矶（DC99） | CN2 GIA | 64 | $37/年（折合月均约 $3.08） | 有货 |
-| 5 | 搬瓦工 | [POWERBOX · 限量版](https://cuddy.beer/plan/bandwagonhost-powerbox/) | 美国 · 洛杉矶（DC99） | CN2 GIA | 64 | $45/年（折合月均约 $3.75） | 缺货 |
-| 6 | 搬瓦工 | [The Tokyo Plan v2 · 限量版](https://cuddy.beer/plan/bandwagonhost-the-tokyo-plan-v2/) | 日本 · 东京（DC39v2） | CMIN2 | 64 | $99/年（折合月均约 $8.25） | 缺货 |
-| 7 | 搬瓦工 | [The Amsterdam Plan · 限量版](https://cuddy.beer/plan/bandwagonhost-the-amsterdam-plan/) | 荷兰 · 阿姆斯特丹（DC1） | CN2 GIA / CMIN2 | 68 | $39/年（折合月均约 $3.25） | 有货 |
-| 8 | DMIT | [Pocket · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 59 | $17.9/月 | 有货 |
-| 9 | DMIT | [STARTER · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-starter-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 59 | $37.9/月 | 有货 |
-| 10 | DMIT | [TINY · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-tiny-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 58 | $11.9/月 | 有货 |
+| 1 | DMIT | [Pocket · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 59 | $17.9/月 | 有货 |
+| 2 | DMIT | [STARTER · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-starter-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 59 | $37.9/月 | 有货 |
+| 3 | DMIT | [TINY · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-tiny-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 58 | $11.9/月 | 有货 |
+| 4 | DMIT | [Pocket · Los Angeles · Premium · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-premium-as3/) | 美国 · 洛杉矶 | CN2 GIA | 58 | $17.9/月 | 有货 |
+| 5 | DMIT | [STARTER · Los Angeles · Premium · AS3](https://cuddy.beer/plan/dmit-starter-los-angeles-premium-as3/) | 美国 · 洛杉矶 | CN2 GIA | 58 | $37.9/月 | 有货 |
+| 6 | VMISS | [Basic · LA 9929](https://cuddy.beer/plan/vmiss-basic-la-9929/) | 美国 · 洛杉矶 | AS9929 | 57 | 6 加元/月（约 $4.38） | 缺货 |
+| 7 | VMISS | [Basic · LA CMIN2](https://cuddy.beer/plan/vmiss-basic-la-cmin2/) | 美国 · 洛杉矶 | CMIN2 | 57 | 6 加元/月（约 $4.38） | 缺货 |
+| 8 | DMIT | [MINI · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-mini-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 57 | $67.9/月 | 有货 |
+| 9 | VMISS | [Basic · LA CN2 GIA](https://cuddy.beer/plan/vmiss-basic-la-cn2-gia/) | 美国 · 洛杉矶 | CN2 GIA | 56 | 6 加元/月（约 $4.38） | 缺货 |
+| 10 | ByteVirt | [VPS-1024-KVM-CN2 GIA LA](https://cuddy.beer/plan/bytevirt-vps-1024-kvm-cn2-gia-la/) | 美国 · 洛杉矶 | CN2 GIA | 56 | $100/年（折合月均约 $8.33） | 缺货 |
 
 ## 🚀 大流量榜（流量划算 Top 8）
 
@@ -86,8 +86,8 @@
 | 搬瓦工 | [BIGGERBOX-20-1024 · 限量版](https://cuddy.beer/plan/bandwagonhost-biggerbox-20-1024/) | 美国 · 洛杉矶（DC99） · CN2 GIA | $37/年（折合月均约 $3.08） |
 | DMIT | [Pocket · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 · CMIN2 | $17.9/月 |
 | DMIT | [STARTER · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-starter-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 · CMIN2 | $37.9/月 |
-| ByteVirt | [VPS-512-KVM-Premium-JP](https://cuddy.beer/plan/bytevirt-vps-512-kvm-premium-jp/) | 日本 · 东京 · 日本软银 | $30/年（折合月均约 $2.5） |
-| ByteVirt | [VPS-1024-KVM-Premium-JP](https://cuddy.beer/plan/bytevirt-vps-1024-kvm-premium-jp/) | 日本 · 东京 · 日本软银 | $50/年（折合月均约 $4.17） |
+| ByteVirt | VPS-512-KVM-Premium-JP | 日本 · 东京 · 日本软银 | $30/年（折合月均约 $2.5） |
+| ByteVirt | VPS-1024-KVM-Premium-JP | 日本 · 东京 · 日本软银 | $50/年（折合月均约 $4.17） |
 | Evoxt | [VM-0.5 Premium · 大阪](https://cuddy.beer/plan/evoxt-vm-0-5-premium/) | 日本 · 大阪 · 日本软银 | $2.99/月 |
 | Evoxt | [VM-0.5 Premium · 香港](https://cuddy.beer/plan/evoxt-vm-0-5-premium-hong-kong/) | 中国香港 · CMI | $2.99/月 |
 | VMISS | [Elite · LA CMIN2](https://cuddy.beer/plan/vmiss-elite-la-cmin2/) | 美国 · 洛杉矶 · CMIN2 | 38 加元/月（约 $27.74） |
@@ -99,7 +99,7 @@
 | V.PS | [AMS Large · Storage](https://cuddy.beer/plan/vps-ams-large-storage/) | 荷兰 · 阿姆斯特丹 · 普通国际线 | €9.95/月（约 $10.75） |
 | V.PS | [AMS Medium · Storage](https://cuddy.beer/plan/vps-ams-medium-storage/) | 荷兰 · 阿姆斯特丹 · 普通国际线 | €7.95/月（约 $8.59） |
 | Vultr | [vhp-1c-1gb-amd · High Performance](https://cuddy.beer/plan/vultr-vhp-1c-1gb-amd-high-performance/) | 全球多机房可选（共 31 地） · 普通国际线 | $6/月 |
-| Vultr | [vhp-1c-1gb-intel · High Performance](https://cuddy.beer/plan/vultr-vhp-1c-1gb-intel-high-performance/) | 全球多机房可选（共 31 地） · 普通国际线 | $6/月 |
+| Vultr | [vhp-1c-1gb-intel · High Performance](https://cuddy.beer/plan/vultr-vhp-1c-1gb-intel-high-performance/) | 全球多机房可选（共 32 地） · 普通国际线 | $6/月 |
 | JustHost | VPS Promo · Moscow | 俄罗斯 · 莫斯科 · 俄罗斯线路(波动大) | ₽229/月（约 $2.5） |
 | JustHost | Sirius IPv6 · Moscow | 俄罗斯 · 莫斯科 · 俄罗斯线路(波动大) | ₽747.72/月（约 $8.15） |
 
@@ -126,6 +126,6 @@
 
 ---
 
-📅 更新日期：2026-12-05（数据同步自 cuddy.beer，站点数据最后更新 2026-12-05 23:18 UTC，每日自动更新）
+📅 更新日期：2026-12-06（数据同步自 cuddy.beer，站点数据最后更新 2026-12-06 22:47 UTC，每日自动更新）
 
 🌐 [cuddy.beer](https://cuddy.beer) · 📣 [Telegram 频道 @VPSDealsCN](https://t.me/VPSDealsCN) · 📺 [YouTube](https://www.youtube.com/channel/UCiExVj19dzRLxhWHS3QGLYw) · 🐦 [X @VPSDealsCN](https://x.com/VPSDealsCN)
