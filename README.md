@@ -2,7 +2,7 @@
 
 > 专挑个人自用 VPS 与特价限量款：盯紧搬瓦工、DMIT、ByteVirt、VMISS 等 10 家商家的补货、降价与特价机，按回国线路和价格排好榜，低价是王道，线路不将就。
 
-- 🌐 完整版网站：[cuddy.beer](https://cuddy.beer)（全部 1321 款套餐可按运营商 / 地区 / 预算筛选：[全部套餐](https://cuddy.beer/catalog/)）
+- 🌐 完整版网站：[cuddy.beer](https://cuddy.beer)（全部 1322 款套餐可按运营商 / 地区 / 预算筛选：[全部套餐](https://cuddy.beer/catalog/)）
 - 📣 Telegram 频道：[@VPSDealsCN](https://t.me/VPSDealsCN) —— 补货、降价、新优惠码第一时间推送，缺货的好货蹲这里等放货
 - 📺 YouTube：[VPS 补货情报](https://www.youtube.com/channel/UCiExVj19dzRLxhWHS3QGLYw) · 🐦 X：[@VPSDealsCN](https://x.com/VPSDealsCN)
 
@@ -74,7 +74,7 @@
 | [CloudCone](https://cuddy.beer/provider/cloudcone/) | 美国洛杉矶平价云主机，主打年付促销低价款。 | 普通国际线，没有针对国内专门优化。 | 6 个套餐 |
 | [V.PS](https://cuddy.beer/provider/vps/) | 欧洲背景云品牌，香港、日本、欧美机房都有。 | 以国际常规线路为主，港日机房胜在物理距离近、延迟较低。 | 61 个套餐 |
 | [Vultr](https://cuddy.beer/provider/vultr/) | 全球老牌大厂，按小时扣费随时能删，全球 30 多个机房随便开。 | 普通国际线，没有国内优化，晚高峰直连容易卡或绕路。 | 88 个套餐 |
-| [JustHost](https://cuddy.beer/provider/justhost/) | 俄罗斯超低价商家，适合冷门地区或极低预算的备选需求。 | 莫斯科实测延迟高、波动大且不是宣传的 CN2；新西伯利亚对联通直连还行，但整体稳定度不如前面几家。 | 48 个套餐 |
+| [JustHost](https://cuddy.beer/provider/justhost/) | 俄罗斯超低价商家，适合冷门地区或极低预算的备选需求。 | 莫斯科实测延迟高、波动大且不是宣传的 CN2；新西伯利亚对联通直连还行，但整体稳定度不如前面几家。 | 49 个套餐 |
 
 每家的适合 / 不适合人群与避坑说明见各商家专页（点商家名进入）。
 
@@ -86,12 +86,12 @@
 | 搬瓦工 | [BIGGERBOX-20-1024 · 限量版](https://cuddy.beer/plan/bandwagonhost-biggerbox-20-1024/) | 美国 · 洛杉矶（DC99） · CN2 GIA | $37/年（折合月均约 $3.08） |
 | DMIT | [Pocket · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 · CMIN2 | $17.9/月 |
 | DMIT | [STARTER · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-starter-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 · CMIN2 | $37.9/月 |
-| ByteVirt | [VPS-2048-KVM-CN2 GIA-LA](https://cuddy.beer/plan/bytevirt-vps-2048-kvm-cn2-gia-la/) | 美国 · 洛杉矶 · CN2 GIA | $200/年（折合月均约 $16.67） |
-| ByteVirt | [VPS-3072-KVM-CN2 GIA-LA](https://cuddy.beer/plan/bytevirt-vps-3072-kvm-cn2-gia-la/) | 美国 · 洛杉矶 · CN2 GIA | $36.3/月 |
+| ByteVirt | VPS-512-KVM-Premium-JP | 日本 · 东京 · 日本软银 | $30/年（折合月均约 $2.5） |
+| ByteVirt | VPS-1024-KVM-Premium-JP | 日本 · 东京 · 日本软银 | $50/年（折合月均约 $4.17） |
 | Evoxt | [VM-0.5 Premium · 大阪](https://cuddy.beer/plan/evoxt-vm-0-5-premium/) | 日本 · 大阪 · 日本软银 | $2.99/月 |
 | Evoxt | [VM-0.5 Premium · 香港](https://cuddy.beer/plan/evoxt-vm-0-5-premium-hong-kong/) | 中国香港 · CMI | $2.99/月 |
-| VMISS | [Elite · LA CMIN2](https://cuddy.beer/plan/vmiss-elite-la-cmin2/) | 美国 · 洛杉矶 · CMIN2 | 38 加元/月（约 $27.74） |
-| VMISS | [Ultra · LA CMIN2](https://cuddy.beer/plan/vmiss-ultra-la-cmin2/) | 美国 · 洛杉矶 · CMIN2 | 75 加元/月（约 $54.75） |
+| VMISS | Pro · LA 9929 | 美国 · 洛杉矶 · AS9929 | 20 加元/月（约 $14.6） |
+| VMISS | [Pro · LA CMIN2](https://cuddy.beer/plan/vmiss-pro-la-cmin2/) | 美国 · 洛杉矶 · CMIN2 | 20 加元/月（约 $14.6） |
 | RackNerd | [1 GB KVM VPS](https://cuddy.beer/plan/racknerd-1-gb-kvm-vps/) | — · 普通国际线 | $21.99/年（折合月均约 $1.83） |
 | RackNerd | [2 GB KVM VPS](https://cuddy.beer/plan/racknerd-2-gb-kvm-vps/) | — · 普通国际线 | $35.99/年（折合月均约 $3.0） |
 | CloudCone | [SSD VPS 1](https://cuddy.beer/plan/cloudcone-ssd-vps-1/) | 美国 · 洛杉矶 · 普通国际线 | $28/年（折合月均约 $2.33） |
@@ -99,9 +99,9 @@
 | V.PS | [AMS Large · Storage](https://cuddy.beer/plan/vps-ams-large-storage/) | 荷兰 · 阿姆斯特丹 · 普通国际线 | €9.95/月（约 $10.75） |
 | V.PS | [AMS Medium · Storage](https://cuddy.beer/plan/vps-ams-medium-storage/) | 荷兰 · 阿姆斯特丹 · 普通国际线 | €7.95/月（约 $8.59） |
 | Vultr | [vhp-1c-1gb-amd · High Performance](https://cuddy.beer/plan/vultr-vhp-1c-1gb-amd-high-performance/) | 全球多机房可选（共 31 地） · 普通国际线 | $6/月 |
-| Vultr | [vhp-1c-1gb-intel · High Performance](https://cuddy.beer/plan/vultr-vhp-1c-1gb-intel-high-performance/) | 全球多机房可选（共 31 地） · 普通国际线 | $6/月 |
+| Vultr | [vhp-1c-1gb-intel · High Performance](https://cuddy.beer/plan/vultr-vhp-1c-1gb-intel-high-performance/) | 全球多机房可选（共 30 地） · 普通国际线 | $6/月 |
+| JustHost | [VPS Promo · Moscow](https://cuddy.beer/plan/justhost-vps-promo-moscow/) | 俄罗斯 · 莫斯科 · 俄罗斯线路(波动大) | ₽229/月（约 $2.5） |
 | JustHost | Sirius IPv6 · Moscow | 俄罗斯 · 莫斯科 · 俄罗斯线路(波动大) | ₽747.72/月（约 $8.15） |
-| JustHost | [Sirius IPv6 · Novosibirsk](https://cuddy.beer/plan/justhost-sirius-ipv6-novosibirsk/) | 俄罗斯 · 新西伯利亚 · 俄罗斯直连(备选) | ₽747.72/月（约 $8.15） |
 
 购买入口统一走网站 [cuddy.beer](https://cuddy.beer)，可按运营商（[联通](https://cuddy.beer/liantong/) / [电信](https://cuddy.beer/dianxin/) / [移动](https://cuddy.beer/yidong/)）看适配套餐。
 
@@ -126,6 +126,6 @@
 
 ---
 
-📅 更新日期：2026-12-07（数据同步自 cuddy.beer，站点数据最后更新 2026-12-07 22:47 UTC，每日自动更新）
+📅 更新日期：2026-12-08（数据同步自 cuddy.beer，站点数据最后更新 2026-12-08 22:47 UTC，每日自动更新）
 
 🌐 [cuddy.beer](https://cuddy.beer) · 📣 [Telegram 频道 @VPSDealsCN](https://t.me/VPSDealsCN) · 📺 [YouTube](https://www.youtube.com/channel/UCiExVj19dzRLxhWHS3QGLYw) · 🐦 [X @VPSDealsCN](https://x.com/VPSDealsCN)
