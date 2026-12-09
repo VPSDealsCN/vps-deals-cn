@@ -17,7 +17,7 @@
 | # | 商家 | 套餐 | 机房 | 线路 | 年付价格 | 库存 |
 |---|------|------|------|------|----------|------|
 | 1 | ByteVirt | NAT-1024-LXC | 多地区 | 普通国际线 | 年付 $12 （折合月均约 $1.0） | 有货 |
-| 2 | ByteVirt | NAT-1024-KVM | 多地区 | 普通国际线 | 年付 $14 （折合月均约 $1.17） | 有货 |
+| 2 | ByteVirt | NAT-1024-KVM | 多地区 | 普通国际线 | 年付 $14 （折合月均约 $1.17） | 缺货 |
 | 3 | ByteVirt | VPS-1024-KVM-Lite-HK | 中国香港 | 普通国际线 | 年付 $20 （折合月均约 $1.67） | 缺货 |
 | 4 | ByteVirt | VPS-1024-KVM-TR | 土耳其 | 普通国际线 | 年付 $20 （折合月均约 $1.67） | 缺货 |
 | 5 | ByteVirt | VPS-1024-KVM-US | 美国 | 普通国际线 | 年付 $20 （折合月均约 $1.67） | 缺货 |
@@ -86,11 +86,11 @@
 | 搬瓦工 | [BIGGERBOX-20-1024 · 限量版](https://cuddy.beer/plan/bandwagonhost-biggerbox-20-1024/) | 美国 · 洛杉矶（DC99） · CN2 GIA | $37/年（折合月均约 $3.08） |
 | DMIT | [Pocket · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 · CMIN2 | $17.9/月 |
 | DMIT | [STARTER · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-starter-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 · CMIN2 | $37.9/月 |
-| ByteVirt | VPS-512-KVM-Premium-JP | 日本 · 东京 · 日本软银 | $30/年（折合月均约 $2.5） |
-| ByteVirt | VPS-1024-KVM-Premium-JP | 日本 · 东京 · 日本软银 | $50/年（折合月均约 $4.17） |
+| ByteVirt | [VPS-2048-KVM-CN2 GIA-LA](https://cuddy.beer/plan/bytevirt-vps-2048-kvm-cn2-gia-la/) | 美国 · 洛杉矶 · CN2 GIA | $200/年（折合月均约 $16.67） |
+| ByteVirt | VPS-2048-KVM-Premium-JP | 日本 · 东京 · 日本软银 | $80/年（折合月均约 $6.67） |
 | Evoxt | [VM-0.5 Premium · 大阪](https://cuddy.beer/plan/evoxt-vm-0-5-premium/) | 日本 · 大阪 · 日本软银 | $2.99/月 |
 | Evoxt | [VM-0.5 Premium · 香港](https://cuddy.beer/plan/evoxt-vm-0-5-premium-hong-kong/) | 中国香港 · CMI | $2.99/月 |
-| VMISS | Pro · LA 9929 | 美国 · 洛杉矶 · AS9929 | 20 加元/月（约 $14.6） |
+| VMISS | [Pro · LA 9929](https://cuddy.beer/plan/vmiss-pro-la-9929/) | 美国 · 洛杉矶 · AS9929 | 20 加元/月（约 $14.6） |
 | VMISS | [Pro · LA CMIN2](https://cuddy.beer/plan/vmiss-pro-la-cmin2/) | 美国 · 洛杉矶 · CMIN2 | 20 加元/月（约 $14.6） |
 | RackNerd | [1 GB KVM VPS](https://cuddy.beer/plan/racknerd-1-gb-kvm-vps/) | — · 普通国际线 | $21.99/年（折合月均约 $1.83） |
 | RackNerd | [2 GB KVM VPS](https://cuddy.beer/plan/racknerd-2-gb-kvm-vps/) | — · 普通国际线 | $35.99/年（折合月均约 $3.0） |
@@ -126,6 +126,6 @@
 
 ---
 
-📅 更新日期：2026-12-08（数据同步自 cuddy.beer，站点数据最后更新 2026-12-08 22:47 UTC，每日自动更新）
+📅 更新日期：2026-12-09（数据同步自 cuddy.beer，站点数据最后更新 2026-12-09 22:47 UTC，每日自动更新）
 
 🌐 [cuddy.beer](https://cuddy.beer) · 📣 [Telegram 频道 @VPSDealsCN](https://t.me/VPSDealsCN) · 📺 [YouTube](https://www.youtube.com/channel/UCiExVj19dzRLxhWHS3QGLYw) · 🐦 [X @VPSDealsCN](https://x.com/VPSDealsCN)
