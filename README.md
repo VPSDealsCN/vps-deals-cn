@@ -17,7 +17,7 @@
 | # | 商家 | 套餐 | 机房 | 线路 | 年付价格 | 库存 |
 |---|------|------|------|------|----------|------|
 | 1 | ByteVirt | NAT-1024-LXC | 多地区 | 普通国际线 | 年付 $12 （折合月均约 $1.0） | 有货 |
-| 2 | ByteVirt | NAT-1024-KVM | 多地区 | 普通国际线 | 年付 $14 （折合月均约 $1.17） | 缺货 |
+| 2 | ByteVirt | NAT-1024-KVM | 多地区 | 普通国际线 | 年付 $14 （折合月均约 $1.17） | 有货 |
 | 3 | ByteVirt | VPS-1024-KVM-Lite-HK | 中国香港 | 普通国际线 | 年付 $20 （折合月均约 $1.67） | 缺货 |
 | 4 | ByteVirt | VPS-1024-KVM-TR | 土耳其 | 普通国际线 | 年付 $20 （折合月均约 $1.67） | 缺货 |
 | 5 | ByteVirt | VPS-1024-KVM-US | 美国 | 普通国际线 | 年付 $20 （折合月均约 $1.67） | 缺货 |
@@ -86,8 +86,8 @@
 | 搬瓦工 | [BIGGERBOX-20-1024 · 限量版](https://cuddy.beer/plan/bandwagonhost-biggerbox-20-1024/) | 美国 · 洛杉矶（DC99） · CN2 GIA | $37/年（折合月均约 $3.08） |
 | DMIT | [Pocket · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 · CMIN2 | $17.9/月 |
 | DMIT | [STARTER · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-starter-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 · CMIN2 | $37.9/月 |
-| ByteVirt | NAT-1024-LXC | 多地区 · 普通国际线 | $12/年（折合月均约 $1.0） |
-| ByteVirt | VPS-512-KVM-JP | 日本 · 东京 · 普通国际线 | $16.88/年（折合月均约 $1.41） |
+| ByteVirt | NAT-512-LXC | 多地区 · 普通国际线 | $7.7/年（折合月均约 $0.64） |
+| ByteVirt | NAT-512-KVM | 多地区 · 普通国际线 | $8.8/年（折合月均约 $0.73） |
 | Evoxt | [VM-0.5 Premium · 大阪](https://cuddy.beer/plan/evoxt-vm-0-5-premium/) | 日本 · 大阪 · 日本软银 | $2.99/月 |
 | Evoxt | [VM-0.5 Premium · 香港](https://cuddy.beer/plan/evoxt-vm-0-5-premium-hong-kong/) | 中国香港 · CMI | $2.99/月 |
 | VMISS | [Pro · LA 9929](https://cuddy.beer/plan/vmiss-pro-la-9929/) | 美国 · 洛杉矶 · AS9929 | 20 加元/月（约 $14.6） |
@@ -98,9 +98,9 @@
 | CloudCone | [SSD VPS 2](https://cuddy.beer/plan/cloudcone-ssd-vps-2/) | 美国 · 洛杉矶 · 普通国际线 | $46/年（折合月均约 $3.83） |
 | V.PS | [AMS Large · Storage](https://cuddy.beer/plan/vps-ams-large-storage/) | 荷兰 · 阿姆斯特丹 · 普通国际线 | €9.95/月（约 $10.75） |
 | V.PS | [AMS Medium · Storage](https://cuddy.beer/plan/vps-ams-medium-storage/) | 荷兰 · 阿姆斯特丹 · 普通国际线 | €7.95/月（约 $8.59） |
-| Vultr | [vhp-1c-1gb-amd · High Performance](https://cuddy.beer/plan/vultr-vhp-1c-1gb-amd-high-performance/) | 全球多机房可选（共 31 地） · 普通国际线 | $6/月 |
-| Vultr | [vhp-1c-1gb-intel · High Performance](https://cuddy.beer/plan/vultr-vhp-1c-1gb-intel-high-performance/) | 全球多机房可选（共 31 地） · 普通国际线 | $6/月 |
-| JustHost | [VPS Promo · Moscow](https://cuddy.beer/plan/justhost-vps-promo-moscow/) | 俄罗斯 · 莫斯科 · 俄罗斯线路(波动大) | ₽229/月（约 $2.5） |
+| Vultr | [vhp-1c-1gb-amd · High Performance](https://cuddy.beer/plan/vultr-vhp-1c-1gb-amd-high-performance/) | 全球多机房可选（共 32 地） · 普通国际线 | $6/月 |
+| Vultr | [vhp-1c-1gb-intel · High Performance](https://cuddy.beer/plan/vultr-vhp-1c-1gb-intel-high-performance/) | 全球多机房可选（共 30 地） · 普通国际线 | $6/月 |
+| JustHost | VPS Promo · Moscow | 俄罗斯 · 莫斯科 · 俄罗斯线路(波动大) | ₽229/月（约 $2.5） |
 | JustHost | Sirius IPv6 · Kazan | Kazan, Russia · 普通国际线 | ₽747.72/月（约 $8.15） |
 
 购买入口统一走网站 [cuddy.beer](https://cuddy.beer)，可按运营商（[联通](https://cuddy.beer/liantong/) / [电信](https://cuddy.beer/dianxin/) / [移动](https://cuddy.beer/yidong/)）看适配套餐。
@@ -126,6 +126,6 @@
 
 ---
 
-📅 更新日期：2026-12-10（数据同步自 cuddy.beer，站点数据最后更新 2026-12-10 22:47 UTC，每日自动更新）
+📅 更新日期：2026-12-11（数据同步自 cuddy.beer，站点数据最后更新 2026-12-11 22:47 UTC，每日自动更新）
 
 🌐 [cuddy.beer](https://cuddy.beer) · 📣 [Telegram 频道 @VPSDealsCN](https://t.me/VPSDealsCN) · 📺 [YouTube](https://www.youtube.com/channel/UCiExVj19dzRLxhWHS3QGLYw) · 🐦 [X @VPSDealsCN](https://x.com/VPSDealsCN)
