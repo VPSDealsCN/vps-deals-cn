@@ -2,7 +2,7 @@
 
 > 专挑个人自用 VPS 与特价限量款：盯紧搬瓦工、DMIT、ByteVirt、VMISS 等 10 家商家的补货、降价与特价机，按回国线路和价格排好榜，低价是王道，线路不将就。
 
-- 🌐 完整版网站：[cuddy.beer](https://cuddy.beer)（全部 1370 款套餐可按运营商 / 地区 / 预算筛选：[全部套餐](https://cuddy.beer/catalog/)）
+- 🌐 完整版网站：[cuddy.beer](https://cuddy.beer)（全部 1345 款套餐可按运营商 / 地区 / 预算筛选：[全部套餐](https://cuddy.beer/catalog/)）
 - 📣 Telegram 频道：[@VPSDealsCN](https://t.me/VPSDealsCN) —— 补货、降价、新优惠码第一时间推送，缺货的好货蹲这里等放货
 - 📺 YouTube：[VPS 补货情报](https://www.youtube.com/channel/UCiExVj19dzRLxhWHS3QGLYw) · 🐦 X：[@VPSDealsCN](https://x.com/VPSDealsCN)
 
@@ -37,13 +37,13 @@
 |---|------|------|------|------|--------|------|------|
 | 1 | DMIT | [Pocket · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 59 | $17.9/月 | 有货 |
 | 2 | DMIT | [STARTER · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-starter-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 59 | $37.9/月 | 有货 |
-| 3 | DMIT | [TINY · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-tiny-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 58 | $11.9/月 | 有货 |
-| 4 | DMIT | [Pocket · Los Angeles · Premium · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-premium-as3/) | 美国 · 洛杉矶 | CN2 GIA | 58 | $17.9/月 | 有货 |
-| 5 | DMIT | [STARTER · Los Angeles · Premium · AS3](https://cuddy.beer/plan/dmit-starter-los-angeles-premium-as3/) | 美国 · 洛杉矶 | CN2 GIA | 58 | $37.9/月 | 有货 |
-| 6 | VMISS | [Basic · LA 9929](https://cuddy.beer/plan/vmiss-basic-la-9929/) | 美国 · 洛杉矶 | AS9929 | 57 | 6 加元/月（约 $4.38） | 缺货 |
-| 7 | VMISS | [Basic · LA CMIN2](https://cuddy.beer/plan/vmiss-basic-la-cmin2/) | 美国 · 洛杉矶 | CMIN2 | 57 | 6 加元/月（约 $4.38） | 缺货 |
-| 8 | DMIT | [MINI · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-mini-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 57 | $67.9/月 | 有货 |
-| 9 | VMISS | [Basic · LA CN2 GIA](https://cuddy.beer/plan/vmiss-basic-la-cn2-gia/) | 美国 · 洛杉矶 | CN2 GIA | 56 | 6 加元/月（约 $4.38） | 缺货 |
+| 3 | VMISS | [Basic · LA 9929](https://cuddy.beer/plan/vmiss-basic-la-9929/) | 美国 · 洛杉矶 | AS9929 | 58 | 6 加元/月（约 $4.38） | 缺货 |
+| 4 | VMISS | [Basic · LA CMIN2](https://cuddy.beer/plan/vmiss-basic-la-cmin2/) | 美国 · 洛杉矶 | CMIN2 | 58 | 6 加元/月（约 $4.38） | 缺货 |
+| 5 | VMISS | [Basic · LA CN2 GIA](https://cuddy.beer/plan/vmiss-basic-la-cn2-gia/) | 美国 · 洛杉矶 | CN2 GIA | 58 | 6 加元/月（约 $4.38） | 缺货 |
+| 6 | DMIT | [TINY · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-tiny-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 58 | $11.9/月 | 有货 |
+| 7 | DMIT | [Pocket · Los Angeles · Premium · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-premium-as3/) | 美国 · 洛杉矶 | CN2 GIA | 58 | $17.9/月 | 有货 |
+| 8 | DMIT | [STARTER · Los Angeles · Premium · AS3](https://cuddy.beer/plan/dmit-starter-los-angeles-premium-as3/) | 美国 · 洛杉矶 | CN2 GIA | 58 | $37.9/月 | 有货 |
+| 9 | DMIT | [MINI · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-mini-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 57 | $67.9/月 | 有货 |
 | 10 | ByteVirt | [VPS-1024-KVM-CN2 GIA LA](https://cuddy.beer/plan/bytevirt-vps-1024-kvm-cn2-gia-la/) | 美国 · 洛杉矶 | CN2 GIA | 56 | $100/年（折合月均约 $8.33） | 缺货 |
 
 ## 🚀 大流量榜（流量划算 Top 8）
@@ -74,7 +74,7 @@
 | [CloudCone](https://cuddy.beer/provider/cloudcone/) | 美国洛杉矶平价云主机，主打年付促销低价款。 | 普通国际线，没有针对国内专门优化。 | 6 个套餐 |
 | [V.PS](https://cuddy.beer/provider/vps/) | 欧洲背景云品牌，香港、日本、欧美机房都有。 | 以国际常规线路为主，港日机房胜在物理距离近、延迟较低。 | 61 个套餐 |
 | [Vultr](https://cuddy.beer/provider/vultr/) | 全球老牌大厂，按小时扣费随时能删，全球 30 多个机房随便开。 | 普通国际线，没有国内优化，晚高峰直连容易卡或绕路。 | 88 个套餐 |
-| [JustHost](https://cuddy.beer/provider/justhost/) | 俄罗斯超低价商家，适合冷门地区或极低预算的备选需求。 | 莫斯科实测延迟高、波动大且不是宣传的 CN2；新西伯利亚对联通直连还行，但整体稳定度不如前面几家。 | 97 个套餐 |
+| [JustHost](https://cuddy.beer/provider/justhost/) | 俄罗斯超低价商家，适合冷门地区或极低预算的备选需求。 | 莫斯科实测延迟高、波动大且不是宣传的 CN2；新西伯利亚对联通直连还行，但整体稳定度不如前面几家。 | 72 个套餐 |
 
 每家的适合 / 不适合人群与避坑说明见各商家专页（点商家名进入）。
 
@@ -87,11 +87,11 @@
 | DMIT | [Pocket · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 · CMIN2 | $17.9/月 |
 | DMIT | [STARTER · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-starter-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 · CMIN2 | $37.9/月 |
 | ByteVirt | NAT-512-LXC | 多地区 · 普通国际线 | $7.7/年（折合月均约 $0.64） |
-| ByteVirt | NAT-512-KVM | 多地区 · 普通国际线 | $8.8/年（折合月均约 $0.73） |
+| ByteVirt | NAT-1024-LXC | 多地区 · 普通国际线 | $12/年（折合月均约 $1.0） |
 | Evoxt | [VM-0.5 Premium · 大阪](https://cuddy.beer/plan/evoxt-vm-0-5-premium/) | 日本 · 大阪 · 日本软银 | $2.99/月 |
 | Evoxt | [VM-0.5 Premium · 香港](https://cuddy.beer/plan/evoxt-vm-0-5-premium-hong-kong/) | 中国香港 · CMI | $2.99/月 |
-| VMISS | [Pro · LA 9929](https://cuddy.beer/plan/vmiss-pro-la-9929/) | 美国 · 洛杉矶 · AS9929 | 20 加元/月（约 $14.6） |
-| VMISS | [Pro · LA CMIN2](https://cuddy.beer/plan/vmiss-pro-la-cmin2/) | 美国 · 洛杉矶 · CMIN2 | 20 加元/月（约 $14.6） |
+| VMISS | [Elite · LA 9929](https://cuddy.beer/plan/vmiss-elite-la-9929/) | 美国 · 洛杉矶 · AS9929 | 38 加元/月（约 $27.74） |
+| VMISS | [Elite · LA CMIN2](https://cuddy.beer/plan/vmiss-elite-la-cmin2/) | 美国 · 洛杉矶 · CMIN2 | 38 加元/月（约 $27.74） |
 | RackNerd | [1 GB KVM VPS](https://cuddy.beer/plan/racknerd-1-gb-kvm-vps/) | — · 普通国际线 | $21.99/年（折合月均约 $1.83） |
 | RackNerd | [2 GB KVM VPS](https://cuddy.beer/plan/racknerd-2-gb-kvm-vps/) | — · 普通国际线 | $35.99/年（折合月均约 $3.0） |
 | CloudCone | [SSD VPS 1](https://cuddy.beer/plan/cloudcone-ssd-vps-1/) | 美国 · 洛杉矶 · 普通国际线 | $28/年（折合月均约 $2.33） |
@@ -99,9 +99,9 @@
 | V.PS | [AMS Large · Storage](https://cuddy.beer/plan/vps-ams-large-storage/) | 荷兰 · 阿姆斯特丹 · 普通国际线 | €9.95/月（约 $10.75） |
 | V.PS | [AMS Medium · Storage](https://cuddy.beer/plan/vps-ams-medium-storage/) | 荷兰 · 阿姆斯特丹 · 普通国际线 | €7.95/月（约 $8.59） |
 | Vultr | [vhp-1c-1gb-amd · High Performance](https://cuddy.beer/plan/vultr-vhp-1c-1gb-amd-high-performance/) | 全球多机房可选（共 32 地） · 普通国际线 | $6/月 |
-| Vultr | [vhp-1c-1gb-intel · High Performance](https://cuddy.beer/plan/vultr-vhp-1c-1gb-intel-high-performance/) | 全球多机房可选（共 30 地） · 普通国际线 | $6/月 |
-| JustHost | VPS Promo · Moscow | 俄罗斯 · 莫斯科 · 俄罗斯线路(波动大) | ₽229/月（约 $2.5） |
+| Vultr | [vhp-1c-1gb-intel · High Performance](https://cuddy.beer/plan/vultr-vhp-1c-1gb-intel-high-performance/) | 全球多机房可选（共 32 地） · 普通国际线 | $6/月 |
 | JustHost | Sirius IPv6 · Kazan | Kazan, Russia · 普通国际线 | ₽747.72/月（约 $8.15） |
+| JustHost | Sirius IPv6 · Moscow | 俄罗斯 · 莫斯科 · 俄罗斯线路(波动大) | ₽747.72/月（约 $8.15） |
 
 购买入口统一走网站 [cuddy.beer](https://cuddy.beer)，可按运营商（[联通](https://cuddy.beer/liantong/) / [电信](https://cuddy.beer/dianxin/) / [移动](https://cuddy.beer/yidong/)）看适配套餐。
 
@@ -126,6 +126,6 @@
 
 ---
 
-📅 更新日期：2026-12-11（数据同步自 cuddy.beer，站点数据最后更新 2026-12-11 22:47 UTC，每日自动更新）
+📅 更新日期：2026-12-12（数据同步自 cuddy.beer，站点数据最后更新 2026-12-12 22:47 UTC，每日自动更新）
 
 🌐 [cuddy.beer](https://cuddy.beer) · 📣 [Telegram 频道 @VPSDealsCN](https://t.me/VPSDealsCN) · 📺 [YouTube](https://www.youtube.com/channel/UCiExVj19dzRLxhWHS3QGLYw) · 🐦 [X @VPSDealsCN](https://x.com/VPSDealsCN)
