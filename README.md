@@ -1,8 +1,8 @@
 # VPS 补货情报 · 优惠与补货清单
 
-> 专挑个人自用 VPS 与特价限量款：盯紧搬瓦工、DMIT、ByteVirt、VMISS 等 10 家商家的补货、降价与特价机，按回国线路和价格排好榜，低价是王道，线路不将就。
+> 专挑个人自用 VPS 与特价限量款：盯紧搬瓦工、DMIT、ByteVirt、VMISS 等 11 家商家的补货、降价与特价机，按回国线路和价格排好榜，低价是王道，线路不将就。
 
-- 🌐 完整版网站：[cuddy.beer](https://cuddy.beer)（全部 1222 款套餐可按运营商 / 地区 / 预算筛选：[全部套餐](https://cuddy.beer/catalog/)）
+- 🌐 完整版网站：[cuddy.beer](https://cuddy.beer)（全部 1225 款套餐可按运营商 / 地区 / 预算筛选：[全部套餐](https://cuddy.beer/catalog/)）
 - 📣 Telegram 频道：[@VPSDealsCN](https://t.me/VPSDealsCN) —— 补货、降价、新优惠码第一时间推送，缺货的好货蹲这里等放货
 - 📺 YouTube：[VPS 补货情报](https://www.youtube.com/channel/UCiExVj19dzRLxhWHS3QGLYw) · 🐦 X：[@VPSDealsCN](https://x.com/VPSDealsCN)
 
@@ -17,15 +17,15 @@
 | # | 商家 | 套餐 | 机房 | 线路 | 年付价格 | 库存 |
 |---|------|------|------|------|----------|------|
 | 1 | ByteVirt | NAT-1024-LXC | 多地区 | 常规国际线 | 年付 $12 （折合月均约 $1.0） | 有货 |
-| 2 | ByteVirt | NAT-1024-KVM | 多地区 | 常规国际线 | 年付 $14 （折合月均约 $1.17） | 有货 |
-| 3 | ByteVirt | VPS-1024-KVM-Lite-HK | 中国香港 | 常规国际线 | 年付 $20 （折合月均约 $1.67） | 缺货 |
-| 4 | ByteVirt | VPS-1024-KVM-TR | 土耳其 | 常规国际线 | 年付 $20 （折合月均约 $1.67） | 缺货 |
-| 5 | ByteVirt | VPS-1024-KVM-US | 美国 | 常规国际线 | 年付 $20 （折合月均约 $1.67） | 缺货 |
-| 6 | VMISS | Basic · HK INTL | 中国香港 | 常规国际线 | 年付 30 加元 （折合月均约 $1.73） | 有货 |
-| 7 | ByteVirt | VPS-1024-KVM-HK | 中国香港 | 常规国际线 | 年付 $22 （折合月均约 $1.83） | 缺货 |
-| 8 | ByteVirt | VPS-1024-KVM-JP | 日本 · 东京 | 常规国际线 | 年付 $22 （折合月均约 $1.83） | 有货 |
-| 9 | ByteVirt | VPS-1024-KVM-SG | 新加坡 | 常规国际线 | 年付 $22 （折合月均约 $1.83） | 有货 |
-| 10 | RackNerd | [1 GB KVM VPS](https://cuddy.beer/plan/racknerd-1-gb-kvm-vps/) | 多机房可选（结算页确认） | 常规国际线 | 年付 $21.99 （折合月均约 $1.83） | 缺货 |
+| 2 | DediRock | [Promo 2 GB KVM VPS · Los Angeles](https://cuddy.beer/plan/dedirock-promo-2-gb-kvm-vps-los-angeles/) | 美国 · 洛杉矶 | 常规国际线 | 年付 $12.88 （折合月均约 $1.07） | 有货 |
+| 3 | DediRock | [Promo 2 GB KVM VPS · New York](https://cuddy.beer/plan/dedirock-promo-2-gb-kvm-vps-new-york/) | 美国 · 纽约 | 常规国际线 | 年付 $12.88 （折合月均约 $1.07） | 有货 |
+| 4 | ByteVirt | NAT-1024-KVM | 多地区 | 常规国际线 | 年付 $14 （折合月均约 $1.17） | 有货 |
+| 5 | ByteVirt | VPS-1024-KVM-Lite-HK | 中国香港 | 常规国际线 | 年付 $20 （折合月均约 $1.67） | 缺货 |
+| 6 | ByteVirt | VPS-1024-KVM-TR | 土耳其 | 常规国际线 | 年付 $20 （折合月均约 $1.67） | 缺货 |
+| 7 | ByteVirt | VPS-1024-KVM-US | 美国 | 常规国际线 | 年付 $20 （折合月均约 $1.67） | 缺货 |
+| 8 | VMISS | Basic · HK INTL | 中国香港 | 常规国际线 | 年付 30 加元 （折合月均约 $1.73） | 有货 |
+| 9 | ByteVirt | VPS-1024-KVM-HK | 中国香港 | 常规国际线 | 年付 $22 （折合月均约 $1.83） | 缺货 |
+| 10 | ByteVirt | VPS-1024-KVM-JP | 日本 · 东京 | 常规国际线 | 年付 $22 （折合月均约 $1.83） | 有货 |
 
 缺货款点 [Telegram 频道](https://t.me/VPSDealsCN) 蹲补货，补货会第一时间推送。
 
@@ -56,12 +56,12 @@
 | 4 | ByteVirt | 16C32G-KVM-Lite-HK-990T | 966.8 TB/月 / 3000 Mbps | 中国香港 | 常规国际线 | 3.2327 | $300/月 | 缺货 |
 | 5 | ByteVirt | VPS-PERFORMANCE-4096-KVM-US | 15 TB/月 / 1000 Mbps | 美国 | 常规国际线 | 3.2 | $60/年（折合月均约 $5.0） | 缺货 |
 | 6 | ByteVirt | VPS-4096-KVM-Hinet-D-TW | 200 TB/月 / 800 Mbps | 中国台湾 | 台湾 Hinet | 3.0118 | $800/年（折合月均约 $66.67） | 缺货 |
-| 7 | ByteVirt | VPS-2048-KVM-Lite-HK | 5 TB/月 / 500 Mbps | 中国香港 | 常规国际线 | 2.6442 | $25/年（折合月均约 $2.08） | 缺货 |
-| 8 | ByteVirt | VPS-2048-KVM-US | 5 TB/月 / 500 Mbps | 美国 | 常规国际线 | 2.6442 | $25/年（折合月均约 $2.08） | 缺货 |
+| 7 | DediRock | [Promo 2 GB KVM VPS · Los Angeles](https://cuddy.beer/plan/dedirock-promo-2-gb-kvm-vps-los-angeles/) | 2TB/月 / 1Gbps | 美国 · 洛杉矶 | 常规国际线 | 2.8037 | $12.88/年（折合月均约 $1.07） | 有货 |
+| 8 | DediRock | [Promo 2 GB KVM VPS · New York](https://cuddy.beer/plan/dedirock-promo-2-gb-kvm-vps-new-york/) | 2TB/月 / 1Gbps | 美国 · 纽约 | 常规国际线 | 2.8037 | $12.88/年（折合月均约 $1.07） | 有货 |
 
 ---
 
-## 🏢 厂家一览（10 家）
+## 🏢 厂家一览（11 家）
 
 | 商家 | 一句话定位 | 线路 | 本站在售 |
 |------|-----------|------|----------|
@@ -75,6 +75,7 @@
 | [V.PS](https://cuddy.beer/provider/vps/) | 欧洲背景云品牌，香港、日本、欧美机房都有。 | 以国际常规线路为主，港日机房胜在物理距离近、延迟较低。 | 70 个套餐 |
 | [RakSmart](https://cuddy.beer/provider/raksmart/) | 硅谷共享云年付特价：2核4G 大陆优化 VIP 线路 $49.90/年，活动至 2026-12-31。 | 硅谷大陆优化 VIP（整合联通 CU4837、电信、移动 CMI 回程）、高端 CN2、双 ISP DIA，另有香港/东京国际 BGP 款。 | 6 个套餐 |
 | [斯巴达](https://cuddy.beer/provider/spartanhost/) | 西雅图中国优化线路：AS9929/CMIN2 与 AS4837 两档，联通/移动对口。 | AS9929-CMIN2 档回程联通 AS9929、移动 CMIN2；China Optimised 档走 AS4837（联通优）。西雅图机房，Ryzen 7950X + DDR5 + NVMe。 | 16 个套餐 |
+| [DediRock](https://cuddy.beer/provider/dedirock/) | 年付十几美元的低价引流款，适合轻量建站、测试和自建练手。 | 常规国际线，无 CN2 GIA/AS9929 优化，晚高峰表现一般；要优化线别选这档。 | 3 个套餐 |
 
 每家的适合 / 不适合人群与避坑说明见各商家专页（点商家名进入）。
 
@@ -96,12 +97,14 @@
 | RackNerd | [2 GB KVM VPS](https://cuddy.beer/plan/racknerd-2-gb-kvm-vps/) | 多机房可选（结算页确认） · 常规国际线 | $35.99/年（折合月均约 $3.0） |
 | CloudCone | [SSD VPS 1](https://cuddy.beer/plan/cloudcone-ssd-vps-1/) | 美国 · 圣路易斯（DC1） · 常规国际线 | $26/年（折合月均约 $2.17） |
 | CloudCone | [SSD VPS 1](https://cuddy.beer/plan/cloudcone-ssd-vps-1-los-angeles-ca-dc4/) | 美国 · 洛杉矶（DC4） · 常规国际线 | $28/年（折合月均约 $2.33） |
-| V.PS | [HKG Pro · Cloud](https://cuddy.beer/plan/vps-hkg-pro-cloud/) | 中国香港 · 常规国际线 | €9.95/月（约 $10.64） |
+| V.PS | [HKG Pro · Cloud](https://cuddy.beer/plan/vps-hkg-pro-cloud/) | 中国香港 · 常规国际线 | €9.95/月（约 $10.63） |
 | V.PS | [HKG Essential · Cloud](https://cuddy.beer/plan/vps-hkg-essential-cloud/) | 中国香港 · 常规国际线 | €7.95/月（约 $8.5） |
 | RakSmart | [SV-VPS-2C4G 50G NVME Dual ISP DIA 5G/1T 1IP · 年付特惠](https://cuddy.beer/plan/raksmart-sv-vps-2c4g-50g-nvme-dual-isp-dia-5g-1t-1ip/) | 美国 · 硅谷 · 双ISP DIA | $49.9/年（折合月均约 $4.16） |
 | RakSmart | [SV-VPS-2Cores-4GB-50G NVME-China Optimized VIP 5G/3T-1IP · 年付特惠](https://cuddy.beer/plan/raksmart-sv-vps-2cores-4gb-50g-nvme-china-optimized-vip-5g-3t-1ip/) | 美国 · 硅谷 · 中国优化 | $49.9/年（折合月均约 $4.16） |
 | 斯巴达 | [4096MB SEAKVM AS9929-CMIN2 · Seattle](https://cuddy.beer/plan/spartanhost-4096mb-seakvm-as9929-cmin2-seattle/) | 美国 · 西雅图 · AS9929 / CMIN2 | $24/月 |
 | 斯巴达 | [6144MB SEAKVM AS9929-CMIN2 · Seattle](https://cuddy.beer/plan/spartanhost-6144mb-seakvm-as9929-cmin2-seattle/) | 美国 · 西雅图 · AS9929 / CMIN2 | $36/月 |
+| DediRock | [Promo 2 GB KVM VPS · Los Angeles](https://cuddy.beer/plan/dedirock-promo-2-gb-kvm-vps-los-angeles/) | 美国 · 洛杉矶 · 常规国际线 | $12.88/年（折合月均约 $1.07） |
+| DediRock | [Promo 2 GB KVM VPS · New York](https://cuddy.beer/plan/dedirock-promo-2-gb-kvm-vps-new-york/) | 美国 · 纽约 · 常规国际线 | $12.88/年（折合月均约 $1.07） |
 
 购买入口统一走网站 [cuddy.beer](https://cuddy.beer)，可按运营商（[联通](https://cuddy.beer/liantong/) / [电信](https://cuddy.beer/dianxin/) / [移动](https://cuddy.beer/yidong/)）看适配套餐。
 
@@ -126,6 +129,6 @@
 
 ---
 
-📅 更新日期：2026-12-19（数据同步自 cuddy.beer，站点数据最后更新 2026-12-19 22:47 UTC，每日自动更新）
+📅 更新日期：2026-12-20（数据同步自 cuddy.beer，站点数据最后更新 2026-12-20 22:47 UTC，每日自动更新）
 
 🌐 [cuddy.beer](https://cuddy.beer) · 📣 [Telegram 频道 @VPSDealsCN](https://t.me/VPSDealsCN) · 📺 [YouTube](https://www.youtube.com/channel/UCiExVj19dzRLxhWHS3QGLYw) · 🐦 [X @VPSDealsCN](https://x.com/VPSDealsCN)
