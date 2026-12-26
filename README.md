@@ -23,9 +23,9 @@
 | 5 | CloudCone | [XMAS26-STOR-VPS-1](https://cuddy.beer/plan/cloudcone-xmas26-stor-vps-1/) | 美国 · 洛杉矶（DC4） | 入门性价比档 | 年付 14.24 美元 （折合月均约 $1.19） | 有货 |
 | 6 | CloudCone | [XMAS26-SSD-VPS-1](https://cuddy.beer/plan/cloudcone-xmas26-ssd-vps-1/) | 美国 · 圣路易斯（DC1） | 入门性价比档 | 年付 15.99 美元 （折合月均约 $1.33） | 有货 |
 | 7 | CloudCone | [XMAS26-SSD-VPS-1](https://cuddy.beer/plan/cloudcone-xmas26-ssd-vps-1-los-angeles-ca-dc4/) | 美国 · 洛杉矶（DC4） | 入门性价比档 | 年付 16.99 美元 （折合月均约 $1.42） | 有货 |
-| 8 | ByteVirt | VPS-1024-KVM-Lite-HK | 中国香港 | 入门性价比档 | 年付 20 美元 （折合月均约 $1.67） | 缺货 |
-| 9 | ByteVirt | VPS-1024-KVM-TR | 土耳其 | 入门性价比档 | 年付 20 美元 （折合月均约 $1.67） | 缺货 |
-| 10 | ByteVirt | VPS-1024-KVM-US | 美国 | 入门性价比档 | 年付 20 美元 （折合月均约 $1.67） | 缺货 |
+| 8 | ByteVirt | VPS-1024-KVM-Lite-HK | 中国香港 | 入门性价比档 | 年付 20 美元 （折合月均约 $1.67） | 有货 |
+| 9 | ByteVirt | VPS-1024-KVM-TR | 土耳其 | 入门性价比档 | 年付 20 美元 （折合月均约 $1.67） | 有货 |
+| 10 | ByteVirt | VPS-1024-KVM-US | 美国 | 入门性价比档 | 年付 20 美元 （折合月均约 $1.67） | 有货 |
 
 缺货款点 [Telegram 频道](https://t.me/VPSDealsCN) 蹲补货，补货会第一时间推送。
 
@@ -41,10 +41,10 @@
 | 4 | 搬瓦工 | [SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE · Los Angeles · E-Commerce VPS](https://cuddy.beer/plan/bandwagonhost-special-40g-kvm-promo-v5-cn2-gia-ecommerce-los-angeles-e-commerce-vps-los-angeles-united-states-coresite-la2/) | 美国 · 洛杉矶（LA2 · USCA_9） | CN2 GIA / CMIN2 / 联通优化 | 67 | 实付 299.99 美元/年（约 ¥2007/年，折合 ¥167/月） | 有货 |
 | 5 | 搬瓦工 | [SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE · New York · E-Commerce VPS](https://cuddy.beer/plan/bandwagonhost-special-40g-kvm-promo-v5-cn2-gia-ecommerce-new-york-e-commerce-vps/) | 美国 · 纽约（USNY_8） | CN2 GIA / CMIN2 / 联通优化 | 67 | 实付 299.99 美元/年（约 ¥2007/年，折合 ¥167/月） | 有货 |
 | 6 | 搬瓦工 | [SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE · San Jose · E-Commerce VPS](https://cuddy.beer/plan/bandwagonhost-special-40g-kvm-promo-v5-cn2-gia-ecommerce-san-jose-e-commerce-vps/) | 美国 · 圣何塞（SV10 · USCA_SJC5） | CN2 GIA / CMIN2 / 联通优化 | 67 | 实付 299.99 美元/年（约 ¥2007/年，折合 ¥167/月） | 有货 |
-| 7 | DMIT | [STARTER · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-starter-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 67 | 实付 37.9 美元/月（约 ¥254/月） | 缺货 |
+| 7 | DMIT | [STARTER · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-starter-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 67 | 实付 37.9 美元/月（约 ¥253/月） | 缺货 |
 | 8 | DMIT | [TINY · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-tiny-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 66 | 实付 11.9 美元/月（约 ¥80/月） | 缺货 |
 | 9 | 搬瓦工 | [40G KVM - ECOMMERCE SLA LOS ANGELES · Los Angeles · E-Commerce+SLA](https://cuddy.beer/plan/bandwagonhost-40g-kvm-ecommerce-sla-los-angeles-los-angeles-e-commerce-sla/) | 美国 · 洛杉矶（LA2 · USCA_5） | CN2 GIA / CMIN2 / 联通优化 | 66 | 实付 399.99 美元/年（约 ¥2675/年，折合 ¥223/月） | 有货 |
-| 10 | DMIT | STARTER · Los Angeles · Premium · AS3 | 美国 · 洛杉矶 | CN2 GIA | 66 | 实付 37.9 美元/月（约 ¥254/月） | 缺货 |
+| 10 | DMIT | STARTER · Los Angeles · Premium · AS3 | 美国 · 洛杉矶 | CN2 GIA | 66 | 实付 37.9 美元/月（约 ¥253/月） | 缺货 |
 
 ## 🚀 大流量榜（流量划算 Top 8）
 
@@ -86,7 +86,7 @@
 | 搬瓦工 | [MINIBOX-10-512 · 限量版](https://cuddy.beer/plan/bandwagonhost-minibox-10-512/) | 美国 · 洛杉矶（DC99） · CN2 GIA | 实付 29 美元/年（约 ¥194/年，折合 ¥16/月） |
 | 搬瓦工 | [BIGGERBOX-20-1024 · 限量版](https://cuddy.beer/plan/bandwagonhost-biggerbox-20-1024/) | 美国 · 洛杉矶（DC99） · CN2 GIA | 实付 37 美元/年（约 ¥247/年，折合 ¥21/月） |
 | ByteVirt | [VPS-1024-KVM-Elite-LA](https://cuddy.beer/plan/bytevirt-vps-1024-kvm-elite-la/) | 美国 · 洛杉矶 · AS9929 / CMIN2 | 实付 80 美元/年（约 ¥535/年，折合 ¥45/月） |
-| ByteVirt | [VPS-3072-KVM-Elite-LA](https://cuddy.beer/plan/bytevirt-vps-3072-kvm-elite-la/) | 美国 · 洛杉矶 · AS9929 / CMIN2 | 实付 27 美元/月（约 ¥181/月） |
+| ByteVirt | [VPS-2048-KVM-Elite-LA](https://cuddy.beer/plan/bytevirt-vps-2048-kvm-elite-la/) | 美国 · 洛杉矶 · AS9929 / CMIN2 | 实付 160 美元/年（约 ¥1070/年，折合 ¥89/月） |
 | DMIT | MINI · Hong Kong · Premium · AN5 | 中国香港 · CN2 GIA | 实付 149.9 美元/月（约 ¥1003/月） |
 | DMIT | MICRO · Hong Kong · Premium · AN5 | 中国香港 · CN2 GIA | 实付 199.9 美元/月（约 ¥1337/月） |
 | VMISS | [Elite · LA 9929](https://cuddy.beer/plan/vmiss-elite-la-9929/) | 美国 · 洛杉矶 · AS9929 | 实付 38 加元/月（约 ¥177/月） |
@@ -129,6 +129,6 @@
 
 ---
 
-📅 更新日期：2026-12-25（数据同步自 cuddy.beer，站点数据最后更新 2026-12-25 22:47 UTC，每日自动更新）
+📅 更新日期：2026-12-26（数据同步自 cuddy.beer，站点数据最后更新 2026-12-26 22:47 UTC，每日自动更新）
 
 🌐 [cuddy.beer](https://cuddy.beer) · 📣 [Telegram 频道 @VPSDealsCN](https://t.me/VPSDealsCN) · 📺 [YouTube](https://www.youtube.com/channel/UCiExVj19dzRLxhWHS3QGLYw) · 🐦 [X @VPSDealsCN](https://x.com/VPSDealsCN)
