@@ -16,16 +16,16 @@
 
 | # | 商家 | 套餐 | 机房 | 线路 | 年付价格 | 库存 |
 |---|------|------|------|------|----------|------|
-| 1 | DediRock | Yearly Promo Saver | 机房待核实 | 入门性价比档 | 年付 10.88 美元 （折合月均约 $0.91） | 库存未统计 |
+| 1 | DediRock | Yearly Promo Saver | 机房待核实 | 入门性价比档 | 年付 10.88 美元 （折合月均约 $0.91） | 缺货 |
 | 2 | ByteVirt | NAT-1024-LXC | 多地区 | 入门性价比档 | 年付 12 美元 （折合月均约 $1.0） | 有货 |
 | 3 | DediRock | [Promo 2 GB KVM VPS LA](https://cuddy.beer/plan/dedirock-promo-2-gb-kvm-vps-la/) | 美国 · 洛杉矶 | 入门性价比档 | 年付 12.88 美元 （折合月均约 $1.07） | 缺货 |
-| 4 | DediRock | [Promo 2 GB KVM VPS NY](https://cuddy.beer/plan/dedirock-promo-2-gb-kvm-vps-ny/) | 美国 · 纽约 | 入门性价比档 | 年付 12.88 美元 （折合月均约 $1.07） | 库存未统计 |
+| 4 | DediRock | [Promo 2 GB KVM VPS NY](https://cuddy.beer/plan/dedirock-promo-2-gb-kvm-vps-ny/) | 美国 · 纽约 | 入门性价比档 | 年付 12.88 美元 （折合月均约 $1.07） | 有货 |
 | 5 | DediRock | [Promo Storage NY Core](https://cuddy.beer/plan/dedirock-promo-storage-ny-core/) | 美国 · 纽约 | 入门性价比档 | 年付 12.88 美元 （折合月均约 $1.07） | 缺货 |
 | 6 | ByteVirt | NAT-1024-KVM | 多地区 | 入门性价比档 | 年付 14 美元 （折合月均约 $1.17） | 有货 |
 | 7 | CloudCone | [XMAS26-STOR-VPS-1](https://cuddy.beer/plan/cloudcone-xmas26-stor-vps-1/) | 美国 · 洛杉矶（DC4） | 入门性价比档 | 年付 14.24 美元 （折合月均约 $1.19） | 有货 |
 | 8 | CloudCone | [XMAS26-SSD-VPS-1](https://cuddy.beer/plan/cloudcone-xmas26-ssd-vps-1/) | 美国 · 圣路易斯（DC1） | 入门性价比档 | 年付 15.99 美元 （折合月均约 $1.33） | 有货 |
 | 9 | CloudCone | [XMAS26-SSD-VPS-1](https://cuddy.beer/plan/cloudcone-xmas26-ssd-vps-1-los-angeles-ca-dc4/) | 美国 · 洛杉矶（DC4） | 入门性价比档 | 年付 16.99 美元 （折合月均约 $1.42） | 有货 |
-| 10 | DediRock | Yearly Promo Economy | 机房待核实 | 入门性价比档 | 年付 17.88 美元 （折合月均约 $1.49） | 库存未统计 |
+| 10 | DediRock | Yearly Promo Economy | 机房待核实 | 入门性价比档 | 年付 17.88 美元 （折合月均约 $1.49） | 有货 |
 
 缺货款点 [Telegram 频道](https://t.me/VPSDealsCN) 蹲补货，补货会第一时间推送。
 
@@ -35,8 +35,8 @@
 
 | # | 商家 | 套餐 | 机房 | 线路 | 推荐分 | 价格 | 库存 |
 |---|------|------|------|------|--------|------|------|
-| 1 | DMIT | [Pocket · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 67 | 实付 17.9 美元/月（约 ¥119/月） | 缺货 |
-| 2 | DMIT | [Pocket · Los Angeles · Premium · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-premium-as3/) | 美国 · 洛杉矶 | CN2 GIA | 67 | 实付 17.9 美元/月（约 ¥119/月） | 缺货 |
+| 1 | DMIT | [Pocket · Los Angeles · Eyeball · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-eyeball-as3/) | 美国 · 洛杉矶 | CMIN2 | 67 | 实付 17.9 美元/月（约 ¥120/月） | 缺货 |
+| 2 | DMIT | [Pocket · Los Angeles · Premium · AS3](https://cuddy.beer/plan/dmit-pocket-los-angeles-premium-as3/) | 美国 · 洛杉矶 | CN2 GIA | 67 | 实付 17.9 美元/月（约 ¥120/月） | 缺货 |
 | 3 | 搬瓦工 | [SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE · Los Angeles · E-Commerce VPS](https://cuddy.beer/plan/bandwagonhost-special-40g-kvm-promo-v5-cn2-gia-ecommerce-los-angeles-e-commerce-vps/) | 美国 · 洛杉矶（LAX10 · USCA_6） | CN2 GIA / CMIN2 / 联通优化 | 67 | 实付 299.99 美元/年（约 ¥2003/年，折合 ¥167/月） | 有货 |
 | 4 | 搬瓦工 | [SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE · Los Angeles · E-Commerce VPS](https://cuddy.beer/plan/bandwagonhost-special-40g-kvm-promo-v5-cn2-gia-ecommerce-los-angeles-e-commerce-vps-los-angeles-united-states-coresite-la2/) | 美国 · 洛杉矶（LA2 · USCA_9） | CN2 GIA / CMIN2 / 联通优化 | 67 | 实付 299.99 美元/年（约 ¥2003/年，折合 ¥167/月） | 有货 |
 | 5 | 搬瓦工 | [SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE · New York · E-Commerce VPS](https://cuddy.beer/plan/bandwagonhost-special-40g-kvm-promo-v5-cn2-gia-ecommerce-new-york-e-commerce-vps/) | 美国 · 纽约（USNY_8） | CN2 GIA / CMIN2 / 联通优化 | 67 | 实付 299.99 美元/年（约 ¥2003/年，折合 ¥167/月） | 有货 |
@@ -53,7 +53,7 @@
 | 1 | ByteVirt | VPS-4096-KVM-US | 15 TB/月 / 800 Mbps | 美国 | 入门性价比档 | 4.7447 | 实付 40 美元/年（约 ¥267/年，折合 ¥22/月） | 缺货 |
 | 2 | CloudCone | [XMAS26-STOR-VPS-2](https://cuddy.beer/plan/cloudcone-xmas26-stor-vps-2/) | 7 TB/月 / 1 Gb/s | 美国 · 洛杉矶（DC4） | 入门性价比档 | 4.4444 | 实付 21.66 美元/年（约 ¥145/年，折合 ¥12/月） | 有货 |
 | 3 | CloudCone | [XMAS26-STOR-VPS-1](https://cuddy.beer/plan/cloudcone-xmas26-stor-vps-1/) | 4 TB/月 / 1 Gb/s | 美国 · 洛杉矶（DC4） | 入门性价比档 | 4.2017 | 实付 14.24 美元/年（约 ¥95/年，折合 ¥8/月） | 有货 |
-| 4 | ByteVirt | VPS-4C8G-KVM-Lite-HK-330T | 330 TB/月 / 1000 Mbps | 中国香港 | 入门性价比档 | 3.976 | 实付 999 美元/年（约 ¥6669/年，折合 ¥556/月） | 缺货 |
+| 4 | ByteVirt | VPS-4C8G-KVM-Lite-HK-330T | 330 TB/月 / 1000 Mbps | 中国香港 | 入门性价比档 | 3.976 | 实付 999 美元/年（约 ¥6670/年，折合 ¥556/月） | 缺货 |
 | 5 | CloudCone | [XMAS26-SSD-VPS-1](https://cuddy.beer/plan/cloudcone-xmas26-ssd-vps-1/) | 4 TB/月 / 1 Gb/s | 美国 · 圣路易斯（DC1） | 入门性价比档 | 3.7594 | 实付 15.99 美元/年（约 ¥107/年，折合 ¥9/月） | 有货 |
 | 6 | CloudCone | [XMAS26-SSD-VPS-1](https://cuddy.beer/plan/cloudcone-xmas26-ssd-vps-1-los-angeles-ca-dc4/) | 4 TB/月 / 1 Gb/s | 美国 · 洛杉矶（DC4） | 入门性价比档 | 3.5211 | 实付 16.99 美元/年（约 ¥113/年，折合 ¥9/月） | 有货 |
 | 7 | ByteVirt | VPS-8C16G-KVM-Lite-HK-660T | 660 TB/月 / 2000 Mbps | 中国香港 | 入门性价比档 | 3.31 | 实付 200 美元/月（约 ¥1335/月） | 缺货 |
@@ -88,7 +88,7 @@
 | ByteVirt | [VPS-1024-KVM-Elite-LA](https://cuddy.beer/plan/bytevirt-vps-1024-kvm-elite-la/) | 美国 · 洛杉矶 · AS9929 / CMIN2 | 实付 80 美元/年（约 ¥534/年，折合 ¥45/月） |
 | ByteVirt | [VPS-2048-KVM-Elite-LA](https://cuddy.beer/plan/bytevirt-vps-2048-kvm-elite-la/) | 美国 · 洛杉矶 · AS9929 / CMIN2 | 实付 160 美元/年（约 ¥1068/年，折合 ¥89/月） |
 | DMIT | MINI · Hong Kong · Premium · AN5 | 中国香港 · CN2 GIA | 实付 149.9 美元/月（约 ¥1001/月） |
-| DMIT | MICRO · Hong Kong · Premium · AN5 | 中国香港 · CN2 GIA | 实付 199.9 美元/月（约 ¥1334/月） |
+| DMIT | MICRO · Hong Kong · Premium · AN5 | 中国香港 · CN2 GIA | 实付 199.9 美元/月（约 ¥1335/月） |
 | VMISS | [Elite · LA 9929](https://cuddy.beer/plan/vmiss-elite-la-9929/) | 美国 · 洛杉矶 · AS9929 | 实付 38 加元/月（约 ¥176/月） |
 | VMISS | [Elite · LA CMIN2](https://cuddy.beer/plan/vmiss-elite-la-cmin2/) | 美国 · 洛杉矶 · CMIN2 | 实付 38 加元/月（约 ¥176/月） |
 | Evoxt | VM-1.5 · Standard | 多地区 · 入门性价比档 | 实付 6.95 美元/月（约 ¥46/月） |
@@ -103,8 +103,8 @@
 | RakSmart | [SV-VPS-2Cores-4GB-50G NVME-China Optimized VIP 5G/3T-1IP · 年付特惠](https://cuddy.beer/plan/raksmart-sv-vps-2cores-4gb-50g-nvme-china-optimized-vip-5g-3t-1ip/) | 美国 · 硅谷 · 中国优化 | 实付 49.9 美元/年（约 ¥333/年，折合 ¥28/月） |
 | 斯巴达 | [4096MB SEAKVM AS9929-CMIN2 · Seattle](https://cuddy.beer/plan/spartanhost-4096mb-seakvm-as9929-cmin2-seattle/) | 美国 · 西雅图 · AS9929 / CMIN2 | 实付 24 美元/月（约 ¥160/月） |
 | 斯巴达 | [6144MB SEAKVM AS9929-CMIN2 · Seattle](https://cuddy.beer/plan/spartanhost-6144mb-seakvm-as9929-cmin2-seattle/) | 美国 · 西雅图 · AS9929 / CMIN2 | 实付 36 美元/月（约 ¥240/月） |
-| DediRock | [Promo 2 GB KVM VPS LA](https://cuddy.beer/plan/dedirock-promo-2-gb-kvm-vps-la/) | 美国 · 洛杉矶 · 入门性价比档 | 实付 12.88 美元/年（约 ¥86/年，折合 ¥7/月） |
 | DediRock | [Promo 2 GB KVM VPS NY](https://cuddy.beer/plan/dedirock-promo-2-gb-kvm-vps-ny/) | 美国 · 纽约 · 入门性价比档 | 实付 12.88 美元/年（约 ¥86/年，折合 ¥7/月） |
+| DediRock | [Promo Performance VPS NY Power](https://cuddy.beer/plan/dedirock-promo-performance-vps-ny-power/) | 美国 · 纽约 · 入门性价比档 | 实付 44.88 美元/年（约 ¥300/年，折合 ¥25/月） |
 
 购买入口统一走网站 [cuddy.beer](https://cuddy.beer)，可按运营商（[联通](https://cuddy.beer/liantong/) / [电信](https://cuddy.beer/dianxin/) / [移动](https://cuddy.beer/yidong/)）看适配套餐。
 
@@ -129,6 +129,6 @@
 
 ---
 
-📅 更新日期：2026-12-31（数据同步自 cuddy.beer，站点数据最后更新 2026-12-31 22:47 UTC，每日自动更新）
+📅 更新日期：2027-01-01（数据同步自 cuddy.beer，站点数据最后更新 2027-01-01 22:47 UTC，每日自动更新）
 
 🌐 [cuddy.beer](https://cuddy.beer) · 📣 [Telegram 频道 @VPSDealsCN](https://t.me/VPSDealsCN) · 📺 [YouTube](https://www.youtube.com/channel/UCiExVj19dzRLxhWHS3QGLYw) · 🐦 [X @VPSDealsCN](https://x.com/VPSDealsCN)
